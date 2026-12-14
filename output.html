@@ -1,0 +1,19 @@
+<main class="mx-auto max-w-7xl px-6 py-10">
+      <header class="mb-8">
+        <p class="text-xs uppercase tracking-[0.2em] text-primary">Secvisio GmbH × Hochschule Fresenius · WS 2026/27</p>
+        <h1 class="mt-2 font-display text-5xl md:text-6xl">Potential OS — from evidence to everyday tips</h1>
+        <p class="mt-3 max-w-3xl text-muted-foreground">
+          How the data from our six case studies would appear inside a longevity app, and the suggestions it would give a user. Tap through the phone: Today, Insight and Progress.
+        </p>
+      </header>
+
+      <nav class="mb-8 flex flex-wrap gap-2">
+        {CASES.map((x) => (
+          <Link key="x.id" to="/" search={{ case: x.id }} class="`rounded-full border px-4 py-2 text-sm transition ${x.id === c.id ? "border-primary bg-primary text-primary-foreground" : "border-border bg-card hover:bg-muted"`}>
+            {x.n} · {x.short}
+          </Link>
+        ))}
+      </nav>
+
+      <PhoneApp key="c.id" c="c" />
+    </main>
